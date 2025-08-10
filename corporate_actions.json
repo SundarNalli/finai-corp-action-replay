@@ -1,0 +1,41 @@
+[
+  {
+    "id": "A1",
+    "date": "2025-08-15",
+    "symbol": "ACME",
+    "type": "split",
+    "ratio_num": 3,
+    "ratio_den": 2
+  },
+  {
+    "id": "A2",
+    "date": "2025-08-20",
+    "symbol": "OGRE",
+    "type": "dividend",
+    "amount_per_share": 0.50
+  },
+  {
+    "id": "A3",
+    "date": "2025-08-25",
+    "symbol": "CASHM",
+    "type": "cash_merger",
+    "cash_per_share": 42.00
+  },
+  {
+    "id": "A4",
+    "date": "2025-08-30",
+    "symbol": "SPIN",
+    "type": "spinoff",
+    "child_symbol": "NEWCO",
+    "child_shares_per_parent": 0.25,
+    "basis_pct_to_child": 0.25
+  },
+  {
+    "id": "A5",
+    "date": "2025-09-05",
+    "symbol": "MSFT",
+    "type": "split",
+    "ratio_num": 5,
+    "ratio_den": 1
+  }
+]

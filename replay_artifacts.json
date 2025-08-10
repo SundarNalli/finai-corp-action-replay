@@ -1,0 +1,394 @@
+{
+  "starting": {
+    "positions": {
+      "ACME": {
+        "symbol": "ACME",
+        "shares": 120.0,
+        "total_cost_basis": 6000.0
+      },
+      "OGRE": {
+        "symbol": "OGRE",
+        "shares": 200.0,
+        "total_cost_basis": 4000.0
+      },
+      "CASHM": {
+        "symbol": "CASHM",
+        "shares": 80.0,
+        "total_cost_basis": 2800.0
+      },
+      "SPIN": {
+        "symbol": "SPIN",
+        "shares": 160.0,
+        "total_cost_basis": 4000.0
+      },
+      "MSFT": {
+        "symbol": "MSFT",
+        "shares": 200.0,
+        "total_cost_basis": 20000.0
+      }
+    },
+    "cash": 10000.0
+  },
+  "ending": {
+    "positions": {
+      "ACME": {
+        "symbol": "ACME",
+        "shares": 180.0,
+        "total_cost_basis": 6000.0
+      },
+      "OGRE": {
+        "symbol": "OGRE",
+        "shares": 200.0,
+        "total_cost_basis": 4000.0
+      },
+      "SPIN": {
+        "symbol": "SPIN",
+        "shares": 160.0,
+        "total_cost_basis": 3000.0
+      },
+      "MSFT": {
+        "symbol": "MSFT",
+        "shares": 1000.0,
+        "total_cost_basis": 20000.0
+      },
+      "NEWCO": {
+        "symbol": "NEWCO",
+        "shares": 40.0,
+        "total_cost_basis": 1000.0
+      }
+    },
+    "cash": 13460.0
+  },
+  "ledger": [
+    {
+      "action_id": "A1",
+      "action_type": "split",
+      "date": "2025-08-15",
+      "description": "ACME split 3:2",
+      "before_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 120.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "CASHM": {
+            "symbol": "CASHM",
+            "shares": 80.0,
+            "total_cost_basis": 2800.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 10000.0
+      },
+      "after_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "CASHM": {
+            "symbol": "CASHM",
+            "shares": 80.0,
+            "total_cost_basis": 2800.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 10000.0
+      },
+      "invariants_ok": true,
+      "invariants_note": "shares_ok=True, mv_ok=True"
+    },
+    {
+      "action_id": "A2",
+      "action_type": "dividend",
+      "date": "2025-08-20",
+      "description": "OGRE dividend $0.50/sh",
+      "before_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "CASHM": {
+            "symbol": "CASHM",
+            "shares": 80.0,
+            "total_cost_basis": 2800.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 10000.0
+      },
+      "after_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "CASHM": {
+            "symbol": "CASHM",
+            "shares": 80.0,
+            "total_cost_basis": 2800.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 10100.0
+      },
+      "invariants_ok": true,
+      "invariants_note": "cash_delta=100.00, expected=100.00"
+    },
+    {
+      "action_id": "A3",
+      "action_type": "cash_merger",
+      "date": "2025-08-25",
+      "description": "CASHM cash merger $42.00/sh",
+      "before_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "CASHM": {
+            "symbol": "CASHM",
+            "shares": 80.0,
+            "total_cost_basis": 2800.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 10100.0
+      },
+      "after_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 13460.0
+      },
+      "invariants_ok": true,
+      "invariants_note": "position removed; cash credited"
+    },
+    {
+      "action_id": "A4",
+      "action_type": "spinoff",
+      "date": "2025-08-30",
+      "description": "SPIN spinoff NEWCO (0.2500 sh/parent, 25.0% basis)",
+      "before_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 4000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          }
+        },
+        "cash": 13460.0
+      },
+      "after_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 3000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          },
+          "NEWCO": {
+            "symbol": "NEWCO",
+            "shares": 40.0,
+            "total_cost_basis": 1000.0
+          }
+        },
+        "cash": 13460.0
+      },
+      "invariants_ok": true,
+      "invariants_note": "basis_conserved=True"
+    },
+    {
+      "action_id": "A5",
+      "action_type": "split",
+      "date": "2025-09-05",
+      "description": "MSFT split 5:1",
+      "before_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 3000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 200.0,
+            "total_cost_basis": 20000.0
+          },
+          "NEWCO": {
+            "symbol": "NEWCO",
+            "shares": 40.0,
+            "total_cost_basis": 1000.0
+          }
+        },
+        "cash": 13460.0
+      },
+      "after_snapshot": {
+        "positions": {
+          "ACME": {
+            "symbol": "ACME",
+            "shares": 180.0,
+            "total_cost_basis": 6000.0
+          },
+          "OGRE": {
+            "symbol": "OGRE",
+            "shares": 200.0,
+            "total_cost_basis": 4000.0
+          },
+          "SPIN": {
+            "symbol": "SPIN",
+            "shares": 160.0,
+            "total_cost_basis": 3000.0
+          },
+          "MSFT": {
+            "symbol": "MSFT",
+            "shares": 1000.0,
+            "total_cost_basis": 20000.0
+          },
+          "NEWCO": {
+            "symbol": "NEWCO",
+            "shares": 40.0,
+            "total_cost_basis": 1000.0
+          }
+        },
+        "cash": 13460.0
+      },
+      "invariants_ok": true,
+      "invariants_note": "shares_ok=True, mv_ok=True"
+    }
+  ]
+}
